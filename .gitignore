@@ -1,0 +1,12 @@
+# Simulink / MATLAB generated files
+slprj/
+*.slxc
+*.asv
+*.bak
+*.slx.original
+
+# Generated outputs
+*.mp4
+
+# Third-party sensor datasheets (not redistributed)
+isi_sensori/
